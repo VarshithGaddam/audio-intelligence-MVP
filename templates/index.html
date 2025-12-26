@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio Intelligence MVP</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎵 Audio Intelligence MVP</h1>
+            <p class="subtitle">Separate music & speech • Classify instruments • Transcribe speech</p>
+        </header>
+
+        <div class="upload-section">
+            <div class="upload-box" id="uploadBox">
+                <div class="upload-icon">📁</div>
+                <h2>Upload Audio File</h2>
+                <p>Drag & drop or click to select</p>
+                <p class="file-info">Supported: WAV, MP3, FLAC, OGG, M4A (Max 50MB)</p>
+                <input type="file" id="fileInput" accept=".wav,.mp3,.flac,.ogg,.m4a" hidden>
+                <button class="btn-primary" onclick="document.getElementById('fileInput').click()">
+                    Choose File
+                </button>
+            </div>
+            <div id="fileName" class="file-name"></div>
+        </div>
+
+        <div id="loading" class="loading" style="display: none;">
+            <div class="spinner"></div>
+            <p>Processing audio... This may take a few moments</p>
+        </div>
+
+        <div id="error" class="error" style="display: none;"></div>
+
+        <div id="results" class="results" style="display: none;">
+            <h2>📊 Analysis Results</h2>
+            
+            <div class="summary-cards">
+                <div class="card">
+                    <div class="card-icon">⏱️</div>
+                    <div class="card-content">
+                        <div class="card-value" id="duration">-</div>
+                        <div class="card-label">Duration</div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🎵</div>
+                    <div class="card-content">
+                        <div class="card-value" id="musicSegments">-</div>
+                        <div class="card-label">Music Segments</div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🗣️</div>
+                    <div class="card-content">
+                        <div class="card-value" id="speechSegments">-</div>
+                        <div class="card-label">Speech Segments</div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🎭</div>
+                    <div class="card-content">
+                        <div class="card-value" id="mixedSegments">-</div>
+                        <div class="card-label">Mixed Segments</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="segments-container" id="segmentsContainer"></div>
+
+            <div class="visualizations-section" id="visualizationsSection" style="display: none;">
+                <h3>📊 Visualizations</h3>
+                <div class="viz-grid">
+                    <div class="viz-item">
+                        <h4>Timeline</h4>
+                        <img id="vizTimeline" class="viz-image" alt="Timeline">
+                    </div>
+                    <div class="viz-item">
+                        <h4>Distribution</h4>
+                        <img id="vizDistribution" class="viz-image" alt="Distribution">
+                    </div>
+                    <div class="viz-item">
+                        <h4>Waveform</h4>
+                        <img id="vizWaveform" class="viz-image" alt="Waveform">
+                    </div>
+                    <div class="viz-item">
+                        <h4>Spectrogram</h4>
+                        <img id="vizSpectrogram" class="viz-image" alt="Spectrogram">
+                    </div>
+                    <div class="viz-item">
+                        <h4>Instruments</h4>
+                        <img id="vizInstruments" class="viz-image" alt="Instruments">
+                    </div>
+                </div>
+            </div>
+
+            <div class="json-section">
+                <h3>📄 Full Results (JSON)</h3>
+                <button class="btn-secondary" onclick="downloadJSON()">Download JSON</button>
+                <pre id="jsonOutput"></pre>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Audio Intelligence MVP • Built for AI/ML Engineer Assignment</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

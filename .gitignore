@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Model weights
+models/
+*.pt
+*.pth
+*.ckpt
+
+# Audio files
+*.wav
+*.mp3
+*.flac
+*.ogg
+sample_audio/*.wav
+sample_audio/*.mp3
+
+# Outputs
+outputs/*.json
+outputs/*.txt
+outputs/*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+logs/

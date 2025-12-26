@@ -1,0 +1,86 @@
+{
+  "audio_file": "sample_audio/mixed_sample.wav",
+  "audio_info": {
+    "duration_seconds": 5.0,
+    "sample_rate": 16000,
+    "num_samples": 80000,
+    "channels": 1
+  },
+  "total_segments": 3,
+  "segments": [
+    {
+      "segment_id": 1,
+      "type": "music",
+      "start_time": 0.0,
+      "end_time": 2.1,
+      "duration": 2.1,
+      "instruments": [
+        {
+          "instrument": "piano",
+          "confidence": 0.42
+        },
+        {
+          "instrument": "guitar",
+          "confidence": 0.31
+        },
+        {
+          "instrument": "violin",
+          "confidence": 0.15
+        }
+      ]
+    },
+    {
+      "segment_id": 2,
+      "type": "speech",
+      "start_time": 2.1,
+      "end_time": 3.8,
+      "duration": 1.7,
+      "transcription": {
+        "text": "This is a sample speech segment for demonstration purposes.",
+        "language": "en",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 1.7,
+            "text": "This is a sample speech segment for demonstration purposes."
+          }
+        ]
+      }
+    },
+    {
+      "segment_id": 3,
+      "type": "music",
+      "start_time": 3.8,
+      "end_time": 5.0,
+      "duration": 1.2,
+      "instruments": [
+        {
+          "instrument": "guitar",
+          "confidence": 0.38
+        },
+        {
+          "instrument": "drums",
+          "confidence": 0.29
+        },
+        {
+          "instrument": "bass",
+          "confidence": 0.21
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "music_segments": 2,
+    "speech_segments": 1,
+    "total_music_duration": 3.3,
+    "total_speech_duration": 1.7,
+    "detected_instruments": [
+      "piano",
+      "guitar",
+      "violin",
+      "drums",
+      "bass"
+    ],
+    "full_transcription": "This is a sample speech segment for demonstration purposes."
+  }
+}
