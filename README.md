@@ -418,9 +418,7 @@ This project was built as an MVP for an AI/ML Engineer position assignment. The 
 
 ---
 
-## 📝 License
 
-This project is for educational/assignment purposes.
 
 ---
 
@@ -433,12 +431,4 @@ This project is for educational/assignment purposes.
 
 ---
 
-## 📞 Contact
 
-For questions about design decisions, implementation details, or future enhancements, please refer to the comprehensive documentation provided.
-
----
-
-**Built with ❤️ for AI/ML Engineering**
-
-*Status: Production-Ready MVP* ✅
